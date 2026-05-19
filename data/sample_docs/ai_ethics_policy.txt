@@ -1,0 +1,5 @@
+AI Ethics Policy Note
+
+Organizations should publish clear guidelines for acceptable AI use. These guidelines should describe model limitations, data handling rules, review responsibilities, and escalation paths when an AI-generated result appears incorrect or harmful.
+
+Good policy documents are practical. They define who owns the system, what monitoring is required, and how users can challenge or appeal automated recommendations.

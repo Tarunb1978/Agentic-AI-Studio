@@ -1,0 +1,5 @@
+AI Privacy Guidance
+
+Privacy-focused AI systems should minimize personal data collection and avoid exposing sensitive details in prompts, logs, and generated answers. RAG applications should also be careful when storing document chunks because chunks may contain personal or restricted information.
+
+Useful privacy controls include access limits, redaction, retention rules, and clear audit logs that show when documents were indexed or queried.

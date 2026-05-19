@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-ollama
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pypdf
+python-dotenv
+pandas
+plotly
